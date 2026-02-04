@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poller One", sans-serif;
+    line-height: 1.6;
+    color: black;
+}
+
+header, nav, .container, .locais {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+header {
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #399cff;
+    font-family: "Outfit", sans-serif;
+}
+
+header i {
+    margin-right: 4px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    color: #fffaf0;
+}
+
+nav {
+    gap: 2rem;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: 200;
+    transition: 0.3s;
+    color: #fffaf0;
+}
+
+main {
+    padding: 2rem;
+    text-align: center;
+    min-height: 100vh;
+}
+
+h1 {
+    margin: 2rem 1rem 1rem 1rem;
+    font-size: 2.5rem;
+    color: #0A3D62;
+}
+
+main p {
+    margin-bottom: 2rem;
+    font-size: 1.2rem;
+}
+
+.container {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 3rem;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.container img {
+    width: 500px;
+    min-width: 300px;
+    border-radius: 12px;
+    margin: 1rem 1rem 2rem 2rem;
+}
+
+.texto {
+    flex: 1;
+    min-width: 300px;
+    border: solid #ffffff 2px;
+    box-shadow: 0 8px 16px rgba(79, 78, 78, 0.2);
+    border-radius: 12px;
+    margin-top: 2rem;
+}
+
+.texto h2 {
+    margin-top: 2rem;
+    color: #0A3D62;
+}
+
+.texto p {
+    font-size: 1.12rem;
+    text-align: justify;
+    margin: 2rem;
+}
+
+.texto ul {
+    text-align: left;
+    margin: 0 0 2rem 2rem;
+    font-size: 1.1rem;
+}
+
+li {
+    margin-bottom: 0.5rem;
+}
+
+.textinho {
+    flex: 1;
+    min-width: 300px;
+    margin: 2rem;
+}
+
+.textinho h2 {
+    text-align: left;
+    color: #0A3D62;
+}
+
+.locais {
+    gap: 1.5rem;
+}
+
+.card {
+    flex: 1;
+    min-width: 250px;
+    padding: 2rem;
+    border-radius: 12px;
+    text-align: center;
+    background-color: #bdccff;
+    color: rgb(0, 0, 0);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    cursor: pointer;
+    box-shadow: 0 8px 16px rgba(79, 78, 78, 0.374);
+}
+
+.card img {
+    width: 150px;
+    height: 150px;
+    margin-bottom: 1rem;
+    border-radius: 50%;
+}
+
+footer {
+    background-color: #0A3D62;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+
+.blue {
+    background-color: #7ebeff;
+}
+
+.yellow {
+    background-color: rgb(255, 218, 97);
+}
+
+.black {
+    background-color: rgb(26, 27, 63);
+    color: aliceblue;
+}
+
+.orange {
+    background-color: rgb(255, 169, 172);
+}
